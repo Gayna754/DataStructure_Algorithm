@@ -1003,8 +1003,8 @@ public:
             }
             ans = max( ans, dp[i]) ;
         }
-        return ans 8
-    }10000000009088601010010101149142
+        return ans 
+    }10000000009088601010010101149143
 public:
     long long maxAlternatingSum(vector<int>& nums) {
         long long even=0;
